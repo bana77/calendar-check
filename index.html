@@ -67,7 +67,7 @@
   .nav-btn:active{transform:scale(.94)}
   .weekdays,.grid{
     display:grid;
-    grid-template-columns:repeat(7,1fr);
+    grid-template-columns:repeat(7,minmax(0,1fr));
     gap:4px;
   }
   .weekdays{margin-bottom:4px}
@@ -78,6 +78,7 @@
   .weekdays .sun{color:#c0392b}
   .weekdays .sat{color:#7d8aa0}
   .day{
+    min-width:0;
     position:relative;
     aspect-ratio:0.95;
     border:none;border-radius:12px;
